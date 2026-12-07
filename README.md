@@ -50,7 +50,7 @@ Have a project idea, want to exchange knowledge or just talk about technology? Y
   <a href="mailto:ephremkadja01@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://ephremkadja.verce.app">
+  <a href="https://ephremkadja.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
